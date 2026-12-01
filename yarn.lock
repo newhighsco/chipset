@@ -4560,7 +4560,7 @@ __metadata:
     "@newhighsco/postcss-config": "npm:4.0.93"
     "@newhighsco/prettier-config": "npm:2.3.19"
     "@newhighsco/release-config": "npm:1.5.12"
-    "@newhighsco/storybook-preset": "npm:10.2.126"
+    "@newhighsco/storybook-preset": "npm:10.2.128"
     "@newhighsco/stylelint-config": "npm:5.0.0"
     "@newhighsco/svgr-config": "npm:1.0.0"
     "@newhighsco/yarn-plugin-preset": "npm:1.1.4"
@@ -4726,17 +4726,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@newhighsco/storybook-preset@npm:10.2.126":
-  version: 10.2.126
-  resolution: "@newhighsco/storybook-preset@npm:10.2.126"
+"@newhighsco/storybook-preset@npm:10.2.128":
+  version: 10.2.128
+  resolution: "@newhighsco/storybook-preset@npm:10.2.128"
   dependencies:
     "@newhighsco/chipset": "npm:7.5.6"
     "@newhighsco/storybook-addon-svgr": "npm:4.0.0"
     "@newhighsco/storybook-addon-transpile-modules": "npm:4.0.0"
     "@storybook/addon-a11y": "npm:10.6.9"
     "@storybook/addon-docs": "npm:10.6.9"
-    "@storybook/addon-styling-webpack": "npm:3.0.3"
-    "@storybook/addon-webpack5-compiler-swc": "npm:4.0.6"
+    "@storybook/addon-styling-webpack": "npm:3.0.4"
+    "@storybook/addon-webpack5-compiler-swc": "npm:4.0.7"
     css-loader: "npm:7.1.5"
     postcss: "npm:8.5.34"
     postcss-loader: "npm:8.2.2"
@@ -4747,7 +4747,7 @@ __metadata:
   peerDependencies:
     "@storybook/react-webpack5": ^10
     storybook: ^10
-  checksum: 10c0/28860455f28d7eb609572b88fc2e076a2f59918c66f0c58c1e77f2de4dd94fec23cbf3fb46d98abbef8be01a068292d2f489e4d40b921e8efc14bb43b1847949
+  checksum: 10c0/709ab3a478be2379764eccd20fa6bafb9035353eda05ab4fff127ef5d2d732acc110eb436f59a03bc75b24c1948e35c171e2baeac9bce9c952b44c5840cdf5a2
   languageName: node
   linkType: hard
 
@@ -6259,25 +6259,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/addon-styling-webpack@npm:3.0.3":
-  version: 3.0.3
-  resolution: "@storybook/addon-styling-webpack@npm:3.0.3"
+"@storybook/addon-styling-webpack@npm:3.0.4":
+  version: 3.0.4
+  resolution: "@storybook/addon-styling-webpack@npm:3.0.4"
   peerDependencies:
-    storybook: ^0.0.0-0 || ^10.0.0 || ^10.0.0-0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0
+    storybook: ^0.0.0-0 || ^10.0.0 || ^10.0.0-0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0
     webpack: ^5.0.0
-  checksum: 10c0/ebb9dc1e9c82c2667e8bee91d7ef8cf45f13c27c6a2f4b0483b4088e3181a614bafe1fa4eff27870633cb99b74c02ec05e13f904d0cce4a0c2424ae5239968b0
+  checksum: 10c0/c1f008829db11c54df1e3f29ca9048df729eeebb71b825db789d381b5795685f9e4cae468e92b232ef7a096ab33b73df8342c603364e989b2f15d5cffd0fab3b
   languageName: node
   linkType: hard
 
-"@storybook/addon-webpack5-compiler-swc@npm:4.0.6":
-  version: 4.0.6
-  resolution: "@storybook/addon-webpack5-compiler-swc@npm:4.0.6"
+"@storybook/addon-webpack5-compiler-swc@npm:4.0.7":
+  version: 4.0.7
+  resolution: "@storybook/addon-webpack5-compiler-swc@npm:4.0.7"
   dependencies:
     "@swc/core": "npm:^1.13.5"
     swc-loader: "npm:^0.2.6"
   peerDependencies:
-    storybook: ^0.0.0-0 || ^9.0.0 || ^10.0.0-0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0
-  checksum: 10c0/d95ed7c0ed7c4bc4ef5f8c20786d561180f73208996227413e6802ea2fef1747fba14f654e679600649ef9c12303cdf6bda6a04dc0c55d0f0ca31f5634fccc28
+    storybook: ^0.0.0-0 || ^9.0.0 || ^10.0.0-0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0
+  checksum: 10c0/a3dc147a69c040b29e166ecdd152466d749c465b1b8dc573884447a7ee76e04fef04ffc985c085793ba090dc8264adbd65ae0b77ce1b6ec3618cd770d661a8fe
   languageName: node
   linkType: hard
 
