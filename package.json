@@ -65,7 +65,7 @@
     "@testing-library/jest-dom": "8.0.0",
     "@testing-library/react": "16.3.3",
     "babel-loader": "10.1.1",
-    "chromatic": "18.15.5",
+    "chromatic": "18.15.6",
     "concurrently": "10.1.0",
     "eslint": "10.16.0",
     "husky": "9.1.7",
