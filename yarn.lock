@@ -4585,7 +4585,7 @@ __metadata:
     "@testing-library/jest-dom": "npm:8.0.0"
     "@testing-library/react": "npm:16.3.3"
     babel-loader: "npm:10.1.1"
-    chromatic: "npm:18.18.0"
+    chromatic: "npm:18.18.1"
     classnames: "npm:2.5.1"
     concurrently: "npm:10.1.0"
     eslint: "npm:10.16.0"
@@ -8760,9 +8760,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chromatic@npm:18.18.0":
-  version: 18.18.0
-  resolution: "chromatic@npm:18.18.0"
+"chromatic@npm:18.18.1":
+  version: 18.18.1
+  resolution: "chromatic@npm:18.18.1"
   dependencies:
     semver: "npm:^7.3.5"
   peerDependencies:
@@ -8785,7 +8785,7 @@ __metadata:
     chroma: dist/bin.cjs
     chromatic: dist/bin.cjs
     chromatic-cli: dist/bin.cjs
-  checksum: 10c0/e83c08703d98ef1acab521de0e26393ee312ffe06ab06c83953fd2ec76b75858b748f376c14fa3c1000037eb1fe14a319fba73fea3f167c0eedc259bdc57cb86
+  checksum: 10c0/7bc118887940e3646738c1ab3a37668aa80cc4bcd652f389caec66dc776206be2b15f5b6d4bff8941c973390fb4d1ad0637963c2af86517e28f76446b126432c
   languageName: node
   linkType: hard
 
