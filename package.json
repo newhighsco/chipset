@@ -41,7 +41,7 @@
     "@iconify/react": "6.0.5",
     "classnames": "2.5.1",
     "react-device-detect": "2.2.3",
-    "url-join": "6.0.0"
+    "url-join": "6.0.1"
   },
   "devDependencies": {
     "@babel/core": "8.1.8",
