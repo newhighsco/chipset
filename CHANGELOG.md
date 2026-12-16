@@ -1,3 +1,9 @@
+## [7.5.8](https://github.com/newhighsco/chipset/compare/v7.5.7...v7.5.8) (2026-12-16)
+
+### Bug Fixes
+
+* **deps:** update dependency url-join to v6.0.1 ([#3575](https://github.com/newhighsco/chipset/issues/3575)) ([4149fc0](https://github.com/newhighsco/chipset/commit/4149fc09006ba32cd23ee9da16a0e06aaa23e1d0))
+
 ## [7.5.6](https://github.com/newhighsco/chipset/compare/v7.5.5...v7.5.6) (2026-11-01)
 
 ### Bug Fixes
