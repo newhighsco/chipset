@@ -4560,7 +4560,7 @@ __metadata:
     "@newhighsco/postcss-config": "npm:4.0.93"
     "@newhighsco/prettier-config": "npm:2.3.19"
     "@newhighsco/release-config": "npm:1.5.12"
-    "@newhighsco/storybook-preset": "npm:10.2.133"
+    "@newhighsco/storybook-preset": "npm:10.2.135"
     "@newhighsco/stylelint-config": "npm:5.0.0"
     "@newhighsco/svgr-config": "npm:1.0.0"
     "@newhighsco/yarn-plugin-preset": "npm:1.1.4"
@@ -4726,9 +4726,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@newhighsco/storybook-preset@npm:10.2.133":
-  version: 10.2.133
-  resolution: "@newhighsco/storybook-preset@npm:10.2.133"
+"@newhighsco/storybook-preset@npm:10.2.135":
+  version: 10.2.135
+  resolution: "@newhighsco/storybook-preset@npm:10.2.135"
   dependencies:
     "@newhighsco/chipset": "npm:7.5.8"
     "@newhighsco/storybook-addon-svgr": "npm:4.0.0"
@@ -4740,14 +4740,14 @@ __metadata:
     css-loader: "npm:7.1.5"
     postcss: "npm:8.5.35"
     postcss-loader: "npm:8.2.2"
-    sass: "npm:1.109.0"
+    sass: "npm:2.1.0"
     sass-loader: "npm:17.1.1"
     storybook-addon-pseudo-states: "npm:10.6.10"
     style-loader: "npm:4.0.0"
   peerDependencies:
     "@storybook/react-webpack5": ^10
     storybook: ^10
-  checksum: 10c0/3935688b0a7a68d9d29c2b6953caaa973ac8d3338aaf1ec7aae3b256144d62bcaf35cacd079d882431a88a4820d961636fc0c94ffd0bce85834befed4d98de1c
+  checksum: 10c0/42bb1cdd576ace25b76621b38a89c5f3ef08cc005b86d08903f7bbd56394f30eb6ad4cd780d45ef19089b6f92b01d893b6ed0655ab341ea8d24fb11a2d20e2fe
   languageName: node
   linkType: hard
 
@@ -16782,9 +16782,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sass@npm:1.109.0":
-  version: 1.109.0
-  resolution: "sass@npm:1.109.0"
+"sass@npm:2.1.0":
+  version: 2.1.0
+  resolution: "sass@npm:2.1.0"
   dependencies:
     "@parcel/watcher": "npm:^2.4.1"
     chokidar: "npm:^5.0.0"
@@ -16795,7 +16795,7 @@ __metadata:
       optional: true
   bin:
     sass: sass.js
-  checksum: 10c0/0f646137f6c0055633e823c2546dac0c7fc8cf0d5010ad60c814b48b94eb46a983c252c56116bec0c3a76a96a5534e95c93e56e49ab0deeda28eee1660c43dd6
+  checksum: 10c0/49142cd1c6b291b0e9e39e80a4d65054770be808487b6cc6efce9634ef8ad63eb02fe4a07b334238ecb190dd68381c1c7e871931fa974576468ebd595b99d178
   languageName: node
   linkType: hard
 
