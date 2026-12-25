@@ -4603,7 +4603,7 @@ __metadata:
     stylelint: "npm:18.3.0"
     typescript: "npm:6.0.3"
     url-join: "npm:6.0.1"
-    webpack: "npm:5.114.3"
+    webpack: "npm:5.114.4"
   peerDependencies:
     react: ^19
     react-dom: ^19
@@ -17667,9 +17667,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"webpack@npm:5, webpack@npm:5.114.3":
-  version: 5.114.3
-  resolution: "webpack@npm:5.114.3"
+"webpack@npm:5, webpack@npm:5.114.4":
+  version: 5.114.4
+  resolution: "webpack@npm:5.114.4"
   dependencies:
     "@types/estree": "npm:^1.0.8"
     "@types/json-schema": "npm:^7.0.15"
@@ -17692,7 +17692,7 @@ __metadata:
       optional: true
   bin:
     webpack: bin/webpack.js
-  checksum: 10c0/3f06a3df2230ef9aa309150301e078ac591d32b36523d4c8343138c3c0f36bdda1ce3aec2415ddb2b3fc5bfb199bdc43817ec22228f7e551dbceb170c3617a6c
+  checksum: 10c0/8945fe1e9444ad0085481c868ee142c3f1b2b5a1deff038a7afbf95585a9bef0da8781e79ab59cad9efa792c5db3e5c9a9d14edadcf6f54dda9c74aede801ff6
   languageName: node
   linkType: hard
 
